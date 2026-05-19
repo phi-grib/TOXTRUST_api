@@ -1,0 +1,13 @@
+[project]
+name = "toxtrust-api"
+version = "0.1.0"
+description = "Flask REST API for TOXTRUST"
+requires-python = ">=3.10"
+dependencies = [
+    "flask",
+    "flask-cors",
+    "toxtrust",
+]
+
+[tool.uv.sources]
+toxtrust = { path = "../TOXTRUST", editable = true }
