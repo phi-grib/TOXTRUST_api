@@ -22,3 +22,9 @@ def deleteEvidence(endpoint_name,evidence_name):
 def getDataErrorPlot(endpoint_name,evidence_name):
     success,data = flask.returnDataErrorPlot(endpoint_name,evidence_name)
     return json.dumps({'success':success,'data':data}),200,{'ContentType':'application/json'}
+
+@app.route(f'{url_base}{version}delete_combination_and_evidence/<string:endpoint_name>',methods=['DELETE'])
+@cross_origin()
+def deleteCombinationAndEvidence(endpoint_name):
+    success,data = flask.deleteCombinationAndEvidence(endpoint_name)
+    return json.dumps({'success':success,'data':data}),200,{'ContentType':'application/json'}

@@ -2,7 +2,6 @@ from flask import request,json,send_file
 from settings import *
 from toxtrust import flask
 import json
-from toxtrust import flask
 # SELECT RULE
 @app.route(f'{url_base}{version}select_rule/<string:endpoint_name>',methods=['POST'])
 @cross_origin()
